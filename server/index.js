@@ -372,13 +372,13 @@ const SIN_LANDING = {
   rezzt: '/producto/rezzt/', 'rezzt-plus': '/producto/rezzt/',
   iq: '/producto/iq/', 'iq-plus': '/producto/iq/',
   'zoom-in': '/producto/zoom-in/',
-  'programa-detox-5-dias': 'https://tiendafuxion.com/storelt/emprendesalud/2086001',
-  'cafe-fit-cappuccino': 'https://tiendafuxion.com/storelt/emprendesalud/2085968',
-  'pack-5-14-keto': 'https://tiendafuxion.com/storelt/emprendesalud/2085993',
-  'pack-5-14-active-mito': 'https://tiendafuxion.com/storelt/emprendesalud/2085994',
-  'base-madre-amarilla': 'https://tiendafuxion.com/storelt/emprendesalud/2085955',
-  'base-madre-roja': 'https://tiendafuxion.com/storelt/emprendesalud/2085957',
-  'base-madre-verde': 'https://tiendafuxion.com/storelt/emprendesalud/2085958',
+  'programa-detox-5-dias': '/producto/programa-detox-5-dias/',
+  'cafe-fit-cappuccino': '/producto/cafe-cafe-fit-cappuccino/',
+  'pack-5-14-keto': '/producto/pack-5-14-keto/',
+  'pack-5-14-active-mito': '/producto/pack-5-14-active-mito/',
+  'base-madre-amarilla': '/producto/base-madre-amarilla/',
+  'base-madre-roja': '/producto/base-madre-roja/',
+  'base-madre-verde': '/producto/base-madre-verde/',
 }
 const LANDINGS_TIENDA = {
   catalogo: '/tienda/',
@@ -393,13 +393,14 @@ const ORIGENES_TIENDA = {
   agente: ['whatsapp', 'agente'],
   anuncio: ['facebook', 'anuncio'],
   tiktok: ['tiktok', 'perfil'],
+  youtube: ['youtube', 'contenido'],
   qr: ['qr', 'impreso'],
   catalogo: ['whatsapp', 'catalogo'],
   blog: ['emprendesalud.net', 'blog'],
 }
 app.get(['/tienda', '/tienda/:producto'], (req, res) => {
   const slug = String(req.params.producto || '').toLowerCase()
-  const ruta = slug ? LANDINGS_TIENDA[slug] : '/'
+  const ruta = slug ? LANDINGS_TIENDA[slug] : '/tienda/'
   if (!ruta) return res.redirect(302, '/tienda')
   res.set('Cache-Control', 'no-store')
   // PowerLink de tiendafuxion.com: tal cual, sin UTM (abre el carrito)
