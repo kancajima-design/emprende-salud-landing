@@ -22,7 +22,7 @@ export const PRODUCTOS: Producto[] = [
   // ── Lanzamientos de noviembre de 2026 (datos de guia-productos: OffiX y tienda, 7 al 11/11) ──
   {
     nombre: "MATCHA PEP-T",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3210283",
+    url: "https://emprendesalud.site.fuxion.com/producto/matcha-pep-t/",
     img: "matcha-pep-t.png",
     tag: "Nuevo",
     linea: "Línea Fit",
@@ -103,10 +103,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "REXET",
     variantes: [
-      { nombre: "REXET doypack 28 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201103" },
-      { nombre: "REXET caja 7 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201102" },
+      { nombre: "REXET doypack 28 sobres", url: "https://emprendesalud.site.fuxion.com/producto/rexet-145993/" },
+      { nombre: "REXET caja 7 sobres", url: "https://emprendesalud.site.fuxion.com/producto/rexet/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201103",
+    url: "https://emprendesalud.site.fuxion.com/producto/rexet-145993/",
     img: "rexet.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -131,7 +131,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "LIQUID FIBER",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085983",
+    url: "https://emprendesalud.site.fuxion.com/producto/liquid-fiber/",
     img: "liquid-fiber.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -151,7 +151,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "FLORA LIV",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085880",
+    url: "https://emprendesalud.site.fuxion.com/producto/flora-liv/",
     img: "flora-liv.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -172,10 +172,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "PRUNEX1",
     variantes: [
-      { nombre: "PRUNEX1 doypack 28 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201105" },
-      { nombre: "PRUNEX1 doypack 7 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201104" },
+      { nombre: "PRUNEX1 doypack 28 sobres", url: "https://emprendesalud.site.fuxion.com/producto/prunex1/" },
+      { nombre: "PRUNEX1 doypack 7 sobres", url: "https://emprendesalud.site.fuxion.com/producto/prunex1-149138/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201105",
+    url: "https://emprendesalud.site.fuxion.com/producto/prunex1/",
     img: "prunex1.png",
     tag: "De noche",
     linea: "Sistema Base",
@@ -200,7 +200,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "ALPHA BALANCE",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085951",
+    url: "https://emprendesalud.site.fuxion.com/producto/alpha-balance/",
     img: "alpha-balance.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -220,7 +220,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BERRY BALANCE",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085959",
+    url: "https://emprendesalud.site.fuxion.com/producto/berry-balance/",
     img: "berry-balance.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -240,7 +240,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PROGRAMA DETOX 5-DÍAS",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086001",
+    url: "https://emprendesalud.site.fuxion.com/producto/programa-detox-5-dias/",
     img: "programa-detox-5-dias.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -260,7 +260,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BIOPRO+ TECT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085966",
+    url: "https://emprendesalud.site.fuxion.com/producto/biopro-tect-141503/",
     img: "biopro-tect.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -284,15 +284,15 @@ export const PRODUCTOS: Producto[] = [
     dato: "Proteína de alto valor biológico para tu alimentación diaria.",
     variantes: [{
       nombre: "BIOPRO+ TECT POTE",
-      url: "https://tiendafuxion.com/storelt/emprendesalud/2085966",
+      url: "https://emprendesalud.site.fuxion.com/producto/biopro-tect-141503/",
     }, {
       nombre: "BIOPRO+ TECT sobres",
-      url: "https://tiendafuxion.com/storelt/emprendesalud/2085967",
+      url: "https://emprendesalud.site.fuxion.com/biopro-tect/",
     }],
   },
   {
     nombre: "PROTEIN ACTIVE",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086005",
+    url: "https://emprendesalud.site.fuxion.com/producto/protein-active-vainilla-y-canela/",
     img: "protein-active.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -312,7 +312,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "NUTRADAY",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085989",
+    url: "https://emprendesalud.site.fuxion.com/producto/nutraday/",
     img: "nutraday.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -333,10 +333,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "VITA XTRA T+",
     variantes: [
-      { nombre: "VITA XTRA T+ doypack 28 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201106" },
-      { nombre: "VITA XTRA T+ caja 7 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201107" },
+      { nombre: "VITA XTRA T+ doypack 28 sobres", url: "https://emprendesalud.site.fuxion.com/vita-xtra-t/" },
+      { nombre: "VITA XTRA T+ caja 7 sobres", url: "https://emprendesalud.site.fuxion.com/producto/vita-xtra-t-144133/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201106",
+    url: "https://emprendesalud.site.fuxion.com/vita-xtra-t/",
     img: "vita-xtra-t.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -361,7 +361,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "VITAENERGIA",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086023",
+    url: "https://emprendesalud.site.fuxion.com/producto/vitaenergia/",
     img: "vitaenergia.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -382,10 +382,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "XPEED",
     variantes: [
-      { nombre: "XPEED pack x 4", url: "https://tiendafuxion.com/storelt/emprendesalud/3201108" },
-      { nombre: "XPEED CITRUS POWER (energía cítrica) pack x 4", url: "https://tiendafuxion.com/storelt/emprendesalud/3201148" },
+      { nombre: "XPEED pack x 4", url: "https://emprendesalud.site.fuxion.com/producto/xpeed/" },
+      { nombre: "XPEED CITRUS POWER (energía cítrica) pack x 4", url: "https://emprendesalud.site.fuxion.com/producto/xpeed-citrus-power/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201108",
+    url: "https://emprendesalud.site.fuxion.com/producto/xpeed/",
     img: "xpeed.png",
     tag: "Base diaria",
     linea: "Sistema Base",
@@ -404,7 +404,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "VERA+",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086021",
+    url: "https://emprendesalud.site.fuxion.com/producto/vera/",
     img: "vera.png",
     tag: "Bienestar",
     linea: "Bebidas de bienestar",
@@ -424,7 +424,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "GANO+ T",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201109",
+    url: "https://emprendesalud.site.fuxion.com/producto/gano-t-146264/",
     img: "gano-t.png",
     tag: "Bienestar",
     linea: "Bebidas de bienestar",
@@ -444,7 +444,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "GANO+ CAPPUCCINO",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085977",
+    url: "https://emprendesalud.site.fuxion.com/producto/gano-cappuccino/",
     img: "gano-cappuccino.png",
     tag: "Bienestar",
     linea: "Bebidas de bienestar",
@@ -464,7 +464,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "CAFÉ GANOMAX",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085974",
+    url: "https://emprendesalud.site.fuxion.com/producto/cafe-ganomax/",
     img: "cafe-ganomax.png",
     tag: "Bienestar",
     linea: "Bebidas de bienestar",
@@ -485,10 +485,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "THERMO T3",
     variantes: [
-      { nombre: "THERMO T3 doypack 28 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201110" },
-      { nombre: "THERMO T3 caja 7 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201111" },
+      { nombre: "THERMO T3 doypack 28 sobres", url: "https://emprendesalud.site.fuxion.com/thermo-t3/" },
+      { nombre: "THERMO T3 caja 7 sobres", url: "https://emprendesalud.site.fuxion.com/producto/thermo-t3-144136/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201110",
+    url: "https://emprendesalud.site.fuxion.com/thermo-t3/",
     img: "thermo-t3.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -513,7 +513,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "NOCARB-T",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201112",
+    url: "https://emprendesalud.site.fuxion.com/nocarb-t/",
     img: "nocarb-t.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -533,7 +533,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "CHOCOLATE FIT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085976",
+    url: "https://emprendesalud.site.fuxion.com/producto/chocolate-fit/",
     img: "chocolate-fit.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -553,7 +553,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "CAFÉ & CAFÉ FIT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201113",
+    url: "https://emprendesalud.site.fuxion.com/producto/cafe-cafe-fit/",
     img: "cafe-cafe-fit.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -573,7 +573,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "CAFÉ & CAFÉ FIT CAPPUCCINO",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085968",
+    url: "https://emprendesalud.site.fuxion.com/producto/cafe-cafe-fit-cappuccino/",
     img: "cafe-cafe-fit-cappuccino.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -593,7 +593,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PACK 5/14 KETO",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085993",
+    url: "https://emprendesalud.site.fuxion.com/producto/pack-5-14-keto/",
     img: "pack-5-14-keto.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -613,7 +613,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PACK 5/14 ACTIVE MITO",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085994",
+    url: "https://emprendesalud.site.fuxion.com/producto/pack-5-14-active-mito/",
     img: "pack-5-14-active-mito.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -633,7 +633,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BIOPRO+ FIT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085961",
+    url: "https://emprendesalud.site.fuxion.com/biopro-fit/",
     img: "biopro-fit.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -653,7 +653,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PROTEIN ACTIVE FIT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086008",
+    url: "https://emprendesalud.site.fuxion.com/producto/protein-active-fit-vainilla-y-canela/",
     img: "protein-active-fit.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -673,7 +673,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PROTEIN XOUP",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201147",
+    url: "https://emprendesalud.site.fuxion.com/producto/protein-xoup-crema-de-brocoli-parmesano/",
     img: "protein-xoup.png",
     tag: "Fit",
     linea: "Línea Fit",
@@ -693,7 +693,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PROBAL",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3144149",
+    url: "https://emprendesalud.site.fuxion.com/producto/probal-143068/",
     img: "probal.png",
     tag: "Belleza",
     linea: "Línea Belleza",
@@ -713,7 +713,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PASSION",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3144145",
+    url: "https://emprendesalud.site.fuxion.com/producto/passion-143067/",
     img: "passion.png",
     tag: "Belleza",
     linea: "Línea Belleza",
@@ -733,7 +733,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "YOUTH ELIXIR",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086026",
+    url: "https://emprendesalud.site.fuxion.com/youth-elixir/",
     img: "youth-elixir.png",
     tag: "Belleza",
     linea: "Línea Belleza",
@@ -753,7 +753,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "GOLDEN FLX",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085884",
+    url: "https://emprendesalud.site.fuxion.com/producto/golden-flx/",
     img: "golden-flx.png",
     tag: "Belleza",
     linea: "Línea Belleza",
@@ -773,7 +773,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BEAUTY-IN",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085953",
+    url: "https://emprendesalud.site.fuxion.com/beauty-in/",
     img: "beauty-in.png",
     tag: "Belleza",
     linea: "Línea Belleza",
@@ -794,10 +794,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "ON",
     variantes: [
-      { nombre: "ON doypack 28 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201114" },
-      { nombre: "ON caja 7 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201115" },
+      { nombre: "ON doypack 28 sobres", url: "https://emprendesalud.site.fuxion.com/producto/on/" },
+      { nombre: "ON caja 7 sobres", url: "https://emprendesalud.site.fuxion.com/producto/on-144134/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201114",
+    url: "https://emprendesalud.site.fuxion.com/producto/on/",
     img: "on.png",
     tag: "Enfoque mental",
     linea: "Línea Vigor Mental",
@@ -823,10 +823,10 @@ export const PRODUCTOS: Producto[] = [
   {
     nombre: "NO STRESS",
     variantes: [
-      { nombre: "NO STRESS doypack 28 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201116" },
-      { nombre: "NO STRESS caja 7 sobres", url: "https://tiendafuxion.com/storelt/emprendesalud/3201117" },
+      { nombre: "NO STRESS doypack 28 sobres", url: "https://emprendesalud.site.fuxion.com/no-stress/" },
+      { nombre: "NO STRESS caja 7 sobres", url: "https://emprendesalud.site.fuxion.com/producto/no-stress-144135/" },
     ],
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201116",
+    url: "https://emprendesalud.site.fuxion.com/no-stress/",
     img: "no-stress.png",
     tag: "Enfoque mental",
     linea: "Línea Vigor Mental",
@@ -851,7 +851,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PRE SPORT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085997",
+    url: "https://emprendesalud.site.fuxion.com/producto/pre-sport/",
     img: "pre-sport.png",
     tag: "Sport",
     linea: "Línea Sport",
@@ -871,7 +871,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "XTRA MILE",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086024",
+    url: "https://emprendesalud.site.fuxion.com/producto/xtra-mile/",
     img: "xtra-mile.png",
     tag: "Sport",
     linea: "Línea Sport",
@@ -891,7 +891,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "POST SPORT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085996",
+    url: "https://emprendesalud.site.fuxion.com/producto/post-sport/",
     img: "post-sport.png",
     tag: "Sport",
     linea: "Línea Sport",
@@ -911,7 +911,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BIOPRO+ SPORT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085963",
+    url: "https://emprendesalud.site.fuxion.com/producto/biopro-sport-141502/",
     img: "biopro-sport.png",
     tag: "Sport",
     linea: "Línea Sport",
@@ -935,15 +935,15 @@ export const PRODUCTOS: Producto[] = [
     dato: "Más de 20 g de proteína por ración.",
     variantes: [{
       nombre: "BIOPRO+ SPORT POTE",
-      url: "https://tiendafuxion.com/storelt/emprendesalud/2085963",
+      url: "https://emprendesalud.site.fuxion.com/producto/biopro-sport-141502/",
     }, {
       nombre: "BIOPRO+ SPORT sobres",
-      url: "https://tiendafuxion.com/storelt/emprendesalud/2085965",
+      url: "https://emprendesalud.site.fuxion.com/biopro-sport/",
     }],
   },
   {
     nombre: "PROTEIN ACTIVE SPORT",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2086012",
+    url: "https://emprendesalud.site.fuxion.com/producto/protein-active-sport-vainilla-y-canela/",
     img: "protein-active-sport.png",
     tag: "Sport",
     linea: "Línea Sport",
@@ -963,7 +963,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "COMBO PONTE EN FORMA",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/3201149",
+    url: "https://emprendesalud.site.fuxion.com/producto/combo-ponte-en-forma/",
     img: "thermo-t3.png",
     tag: "Combo",
     linea: "Línea Fit",
@@ -973,7 +973,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "PROBIX",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085999",
+    url: "https://emprendesalud.site.fuxion.com/producto/probix/",
     img: "probix.png",
     tag: "Probióticos",
     descripcion: "Sobres de la familia FuXion con probióticos, para tus comidas.",
@@ -981,7 +981,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BASE MADRE AMARILLA",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085955",
+    url: "https://emprendesalud.site.fuxion.com/producto/base-madre-amarilla/",
     img: "base-madre-amarilla.png",
     tag: "Base nutricional",
     descripcion: "Base nutricional FuXion para preparaciones y batidos personalizados.",
@@ -989,7 +989,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BASE MADRE ROJA",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085957",
+    url: "https://emprendesalud.site.fuxion.com/producto/base-madre-roja/",
     img: "base-madre-roja.png",
     tag: "Base nutricional",
     descripcion: "Base nutricional FuXion para preparaciones y batidos personalizados.",
@@ -997,7 +997,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     nombre: "BASE MADRE VERDE",
-    url: "https://tiendafuxion.com/storelt/emprendesalud/2085958",
+    url: "https://emprendesalud.site.fuxion.com/producto/base-madre-verde/",
     img: "base-madre-verde.png",
     tag: "Base nutricional",
     descripcion: "Base nutricional FuXion para preparaciones y batidos personalizados.",
